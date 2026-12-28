@@ -1,6 +1,6 @@
 # Rapport de calage
 
-Archive : 60 jours (2026-10-21 → 2026-12-20). Mis à jour chaque semaine.
+Archive : 60 jours (2026-10-28 → 2026-12-27). Mis à jour chaque semaine.
 
 ## Houle face aux bouées
 
@@ -9,15 +9,15 @@ Archive : 60 jours (2026-10-21 → 2026-12-20). Mis à jour chaque semaine.
 | Bouée | Mesures | Modèle côtier Shom | Open-Meteo (MFWAM) | Correction | Erreur avant → après |
 |---|---|---|---|---|---|
 | Gascogne (large) | 0 | — | +2 % | aucune (trop peu de mesures) | — → — |
-| Bilbao-Vizcaya | 1 | -4 % | -8 % | aucune (trop peu de mesures) | 4 % → 4 % |
-| Cap Ferret | 434 | +10 % | +14 % | aucune (sans effet) | 10 % → 12 % |
-| Anglet | 330 | +1 % | +7 % | aucune (sans effet) | 12 % → 14 % |
-| Île d’Yeu Nord | 412 | +14 % | +40 % | ×0,88 | 14 % → 8 % |
-| Les Pierres Noires | 425 | +17 % | +17 % | ×0,85 | 18 % → 10 % |
-| Belle-Île | 420 | +12 % | +12 % | aucune (sans effet) | 11 % → 11 % |
-| SEM-REV (Le Croisic) | 281 | +26 % | +40 % | ×0,79 | 26 % → 8 % |
-| Saint-Jean-de-Luz | 409 | +9 % | +8 % | aucune (sans effet) | 13 % → 12 % |
-| Noirmoutier | 377 | +27 % | +21 % | ×0,79 | 23 % → 11 % |
+| Bilbao-Vizcaya | 1 | -4 % | -9 % | aucune (trop peu de mesures) | 4 % → 4 % |
+| Cap Ferret | 469 | +10 % | +14 % | aucune (sans effet) | 12 % → 13 % |
+| Anglet | 365 | +1 % | +7 % | aucune (sans effet) | 13 % → 14 % |
+| Île d’Yeu Nord | 447 | +13 % | +40 % | ×0,88 | 13 % → 8 % |
+| Les Pierres Noires | 462 | +17 % | +17 % | ×0,86 | 17 % → 12 % |
+| Belle-Île | 455 | +11 % | +12 % | aucune (sans effet) | 11 % → 12 % |
+| SEM-REV (Le Croisic) | 317 | +26 % | +40 % | ×0,80 | 28 % → 10 % |
+| Saint-Jean-de-Luz | 444 | +8 % | +8 % | aucune (sans effet) | 12 % → 13 % |
+| Noirmoutier | 412 | +26 % | +21 % | ×0,80 | 20 % → 12 % |
 
 | Plage | Bouée de référence | Correction |
 |---|---|---|
@@ -54,29 +54,29 @@ Coefficients hauteur / période. Contrôle sur la seconde moitié de l’archive
 
 | Plage | Pas de 3 h | Coefficients | À ±0,2 m | Écart type |
 |---|---|---|---|---|
-| Hossegor Sud | 480 | 0,72 / 1,17 | 60 % | 0,55 m |
-| La Gravière | 480 | 0,89 / 1,22 | 61 % | 0,84 m |
-| La Piste | 480 | 0,71 / 1,22 | 65 % | 0,67 m |
-| Les Bourdaines | 480 | 1,11 / 1,33 | 60 % | 0,98 m |
-| Le Penon | 480 | 1,10 / 1,34 | 62 % | 0,93 m |
-| Vieux-Boucau | 480 | 1,02 / 1,33 | 56 % | 0,99 m |
-| Moliets | 480 | 1,06 / 1,32 | 58 % | 0,98 m |
-| Les Cavaliers | 480 | 0,99 / 1,29 | 66 % | 0,85 m |
-| Côte des Basques | 480 | 1,20 / 1,28 | 61 % | 0,88 m |
-| Hendaye | 480 | 0,23 / 1,32 | 64 % | 0,31 m |
-| Lacanau Centrale | 480 | 0,98 / 1,27 | 63 % | 0,58 m |
-| Carcans-Plage | 480 | 0,98 / 1,27 | 64 % | 0,60 m |
-| Montalivet | 480 | 1,02 / 1,27 | 63 % | 1,07 m |
-| Vert Bois | 480 | 0,85 / 1,27 | 68 % | 0,61 m |
-| La Côte Sauvage | 480 | 0,94 / 1,24 | 61 % | 1,01 m |
-| La Sauzaie | 480 | 0,87 / 1,23 | 70 % | 0,61 m |
-| Les Dunes | 480 | 0,93 / 1,25 | 69 % | 0,67 m |
-| Les Conches | 480 | 0,83 / 1,29 | 63 % | 0,54 m |
-| La Terrière | 480 | 0,76 / 1,24 | 70 % | 0,50 m |
-| Sion-sur-l’Océan | 480 | 0,75 / 1,23 | 71 % | 0,40 m |
-| Grande Plage | 480 | 0,63 / 1,27 | 69 % | 0,39 m |
-| La Govelle | 480 | 1,05 / 1,23 | 67 % | 0,40 m |
-| Penthièvre | 480 | 0,94 / 1,28 | 63 % | 0,48 m |
-| Port Blanc | 480 | 0,83 / 1,27 | 68 % | 0,44 m |
-| La Torche | 480 | 0,91 / 1,28 | 57 % | 0,74 m |
-| Pors Carn | 480 | 0,78 / 1,28 | 53 % | 0,70 m |
+| Hossegor Sud | 480 | 0,72 / 1,16 | 52 % | 0,55 m |
+| La Gravière | 480 | 0,89 / 1,22 | 62 % | 0,81 m |
+| La Piste | 480 | 0,71 / 1,21 | 61 % | 0,71 m |
+| Les Bourdaines | 480 | 1,12 / 1,32 | 60 % | 0,95 m |
+| Le Penon | 480 | 1,12 / 1,33 | 60 % | 0,92 m |
+| Vieux-Boucau | 480 | 1,03 / 1,33 | 55 % | 1,00 m |
+| Moliets | 480 | 1,07 / 1,31 | 58 % | 0,98 m |
+| Les Cavaliers | 480 | 0,99 / 1,28 | 62 % | 0,87 m |
+| Côte des Basques | 480 | 1,21 / 1,28 | 56 % | 0,97 m |
+| Hendaye | 480 | 0,24 / 1,32 | 64 % | 0,30 m |
+| Lacanau Centrale | 480 | 0,99 / 1,27 | 58 % | 0,57 m |
+| Carcans-Plage | 480 | 0,98 / 1,27 | 58 % | 0,58 m |
+| Montalivet | 480 | 1,03 / 1,28 | 57 % | 1,00 m |
+| Vert Bois | 480 | 0,86 / 1,28 | 65 % | 0,50 m |
+| La Côte Sauvage | 480 | 0,94 / 1,24 | 59 % | 0,97 m |
+| La Sauzaie | 480 | 0,87 / 1,24 | 71 % | 0,52 m |
+| Les Dunes | 480 | 0,93 / 1,26 | 70 % | 0,56 m |
+| Les Conches | 480 | 0,83 / 1,30 | 65 % | 0,48 m |
+| La Terrière | 480 | 0,76 / 1,24 | 72 % | 0,41 m |
+| Sion-sur-l’Océan | 480 | 0,75 / 1,24 | 67 % | 0,39 m |
+| Grande Plage | 480 | 0,63 / 1,28 | 63 % | 0,41 m |
+| La Govelle | 480 | 1,05 / 1,24 | 69 % | 0,34 m |
+| Penthièvre | 480 | 0,94 / 1,30 | 63 % | 0,41 m |
+| Port Blanc | 480 | 0,84 / 1,29 | 66 % | 0,38 m |
+| La Torche | 480 | 0,92 / 1,29 | 57 % | 0,64 m |
+| Pors Carn | 480 | 0,78 / 1,28 | 54 % | 0,63 m |
